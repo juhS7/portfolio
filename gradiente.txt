@@ -1,0 +1,96 @@
+Skip Shade Gradient
+#E57D90
+#FB93C0
+#FFAEF4
+#FFCEFF
+
+background-image: linear-gradient(to top, #e57d90, #ea8199, #ee85a2, #f289ab, #f68db4, #f991bc, #fb95c5, #fd99cd, #fe9ed7, #ffa3e1, #ffa8ea, #ffaef4);
+
+
+Pin Palette
+#E57D90 principal
+#A00037   rosa forte
+#F7F5DD cor clara
+#005B4C   azul
+
+
+#71FACA  VERDE
+#009FEA  AZUL
+
+
+CSS Code:
+
+background-image: linear-gradient(to top, #71faca, #00e7dd, #00d2ec, #00baf2, #009fea);
+
+Shades - roxo
+#845EC2
+#A178DF
+#BE93FD
+#DCB0FF
+#FACCFF
+
+
+
+
+
+Shades - azul
+#1A153C
+#443B67
+#716695
+#A094C6
+#D2C4F9
+
+
+gilab
+paleta amarelo
+
+Skip Gradient
+#F2F40D
+#FFC6A4
+#F88F70
+#BB5B3F
+
+paleta amarelo e verde
+
+Matching Gradient
+#EFB810
+#ADB300
+#6AA819
+#009937
+#00884F
+#007463
+
+
+
+paleta roxo
+
+rgba(67, 55, 151, 1)
+
+
+curriculo
+conta no linkdin
+configurar cores do css
+logo
+
+capitão america:
+ffffff-vermelho
+#003076
+000042 - azul
+
+arya stark
+
+#2F4A5C
+
+
+cor securandia: 03084C azul
+
+
+
+capitão america:
+background-image: linear-gradient(to bottom, #f60815, #cf0042, #950056, #500056, #000042)
+
+rgba(222, 4, 5, 1)
+
+portifolio #03084C;
+
+#3ddad7
